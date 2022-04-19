@@ -11,3 +11,7 @@ An example of what I was referring to previously
 For the extent of the project, this is not an issue, since we're only focusing on the nose.
 
 ![image](https://user-images.githubusercontent.com/47124039/164076461-85afba03-2c79-4b10-a778-dd0e1e33ab98.png)
+
+Once you download FaceGen you will be greeted with this start menu. However, you will need to go to the "File" tab on the top right of the screen. Once you click that, the 3 subtabs underneath the original 8 tabs will change. Click on the "Export" tab. You should see these options.
+
+
