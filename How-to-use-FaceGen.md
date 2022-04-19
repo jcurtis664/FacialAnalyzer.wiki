@@ -18,3 +18,6 @@ Once you download FaceGen you will be greeted with this start menu. However, you
 ![image](https://user-images.githubusercontent.com/47124039/164077317-d7bb6b79-f1ce-4a93-a71a-d6015c067726.png)
 
 
+Select the same options I have here. This ensures the application outputs the 3D images in the necessary files as mentioned before (JPEG, MTL, & OBJ).  For the Expression section, we kept it to "current expression", we did not test what neutral expression did to the images. The Similarity transform section does not need to be changed or touched.
+
+Once you have completed that, you're now ready to scan in 2D images to make a 3D face. To do this, return to the "Create" tab that you previously started on. Once again the tabs are on the top right of the screen.
