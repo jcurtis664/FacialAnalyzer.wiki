@@ -9,3 +9,5 @@ This is the link to download the software and again we used the free version whi
 An example of what I was referring to previously
 
 For the extent of the project, this is not an issue, since we're only focusing on the nose.
+
+![image](https://user-images.githubusercontent.com/47124039/164076461-85afba03-2c79-4b10-a778-dd0e1e33ab98.png)
