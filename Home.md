@@ -45,3 +45,34 @@ The necessary Python packages are as follows:
 * sklearn
 
 *For a more in-depth tutorial check out [this website](https://packaging.python.org/en/latest/tutorials/installing-packages/).*
+
+***
+### Installing Blender
+Blender is a free and popular 3D modeling software and is necessary for generating and editing 3D models of patients' faces.
+
+This system uses Blender v2.90 or later and it can be downloaded from [here](https://www.blender.org/download/).
+
+Simply click the 'Download Blender' button to download the 64-bit installer. Then, open the installer and follow the instructions.
+
+![image](https://user-images.githubusercontent.com/71359540/165191472-307254b5-5cd7-4489-a01c-e5b06e6403a7.png)
+
+*For a more in-depth tutorial check out [this video](https://www.youtube.com/watch?v=kfh3NlYEDDM&ab_channel=DCPWebDesigners).*
+
+***
+### Installing Python Packages in Blender
+Blender is a standalone program, however, you can create and run Python scripts within the application.
+
+For our system, you will need to install the Python package 'openpyxl' into the Blender modules folder.
+
+There are a number of ways this can be done, but the easiest method is by simply pip installing openpyxl through the command prompt and copying the package into the Blender modules folder.
+
+Once openpyxl has been pip installed [see Installing Python Packages above], you can find it in your site-packages folder (c:\users\user\appdata\local\programs\python\python310-32\lib\site-packages).
+
+![image](https://user-images.githubusercontent.com/71359540/165192154-793ad5b8-03d5-47e6-aa56-76e27c77bd98.png)
+
+Then, simply copy the 'openpyxl' folder and the 'openpyxl.dist-info' folder into the Blender modules folder, which can be found in 'C:\Program Files\Blender Foundation\Blender 2.90\2.90\scripts\modules'
+
+*For a more in-depth tutorial check out [this website](http://www.codeplastic.com/2019/03/12/how-to-install-python-modules-in-blender/).*
+
+***
+### Installing FaceGen
