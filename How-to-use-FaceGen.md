@@ -34,9 +34,17 @@ Once you complete placing all the landmarks for each side, this screen will pop 
 placeholder
 
 
-Leave both options blank and click "Create from photo(s)"
+Leave both options blank and click "Create from photo(s)" The application will analyze the image and this will take somewhere between 15-40 seconds and your facial image should generate successfully.
 
 You've now created a 3D facial image from several 2D images.
 
 # Modifying your 3d Facial Image
+Once you are complete generating a 3D facial image you should export that facial image. View the exporting section below for more information. Once you've exported it keep that 3D face and modify it to create multiple faces from the original 3D images.
 # Exporting your 3D Face
+If you followed the steps in the Application setup correctly all you need to do is navigate to the "File" tab. Click on it and at the very bottom is the "Export" button.
+
+Click on this button and the file directory will pop up allowing you to name the file and choose where to export it to. Highly recommend creating a separate folder to store all your face data because exporting 1 face should create 3 different files(JPG, MTL, OBJ) if you've set it up correctly. It is also highly recommended that you put the 3 different file types into 1 folder representing 1 one face so you don't have to go looking for each different file for one face in the future. Here is an example of what I'm referring to.
+
+Placeholder
+
+You should have everything you need to know about FaceGen. Good Luck!
