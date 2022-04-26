@@ -39,7 +39,20 @@ Leave both options blank and click "Create from photo(s)" The application will a
 You've now created a 3D facial image from several 2D images.
 
 # Modifying your 3d Facial Image
-Once you are complete generating a 3D facial image you should export that facial image. View the exporting section below for more information. Once you've exported it keep that 3D face and modify it to create multiple faces from the original 3D images.
+Once you have completed generating a 3D facial image you should export that facial image. View the exporting section below for more information. Once you've exported it keep that 3D face and modify it to create multiple faces from the original 3D images.
+
+In order to modify your 3D face after you've exported it, you need to navigate to the "Modify" tab on the top right. Once you do you will be greeted with these options.
+
+Placeholder
+
+
+As you can see this will allow you to change the Age, Gender, Caricature, symmetry, and ethnicity of your face. All you need to do is move a slider from one direction to the other and you will see the change in real-time. 
+
+It is recommended that you use 1 slider at a time and use your judgment to decide if the new face you've created is sufficiently different enough from what you started with. 1 slider at a time should be enough but feel free to change multiple at a time. Once you've created a sufficiently different face go back to the export tab and export that face. Return to the modify tab and continue modifying the face to get more alternate faces. You should be able to create 6-10 different faces from the original 3 2D images you started with. Here is an example of what changing the Age slider does to a face.
+
+Placeholder
+
+
 # Exporting your 3D Face
 If you followed the steps in the Application setup correctly all you need to do is navigate to the "File" tab. Click on it and at the very bottom is the "Export" button.
 
