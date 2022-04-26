@@ -4,12 +4,12 @@ In order to make more faces for your database, we used an application called Fac
 https://facegen.com/modeller.htm
 
 This is the link to download the software and again we used the free version which has no hair included and has a big FG in blue printed on the forehead.
-
+For the extent of the project, this is not an issue, since we're only focusing on the nose.
 ![image](https://user-images.githubusercontent.com/47124039/164075734-b6d0f787-76c8-4ee0-ac2a-472e78e4a694.png)
 
 An example of what I was referring to previously
 
-For the extent of the project, this is not an issue, since we're only focusing on the nose.
+
 
 ![image](https://user-images.githubusercontent.com/47124039/164076461-85afba03-2c79-4b10-a778-dd0e1e33ab98.png)
 
