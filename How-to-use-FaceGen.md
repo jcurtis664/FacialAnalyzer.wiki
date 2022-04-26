@@ -31,7 +31,7 @@ Once your images are uploaded, click on the next button underneath. This will ta
 
 Once you complete placing all the landmarks for each side, this screen will pop up.
 
-placeholder
+![image](https://user-images.githubusercontent.com/47124039/165213165-a68af6b5-01c0-43ed-8d66-4162c863d431.png)
 
 
 Leave both options blank and click "Create from photo(s)" The application will analyze the image and this will take somewhere between 15-40 seconds and your facial image should generate successfully.
@@ -43,14 +43,14 @@ Once you have completed generating a 3D facial image you should export that faci
 
 In order to modify your 3D face after you've exported it, you need to navigate to the "Modify" tab on the top right. Once you do you will be greeted with these options.
 
-Placeholder
+![image](https://user-images.githubusercontent.com/47124039/165213378-560e7903-25b3-4fca-b051-08ccf97776f3.png)
 
 
 As you can see this will allow you to change the Age, Gender, Caricature, symmetry, and ethnicity of your face. All you need to do is move a slider from one direction to the other and you will see the change in real-time. 
 
-It is recommended that you use 1 slider at a time and use your judgment to decide if the new face you've created is sufficiently different enough from what you started with. 1 slider at a time should be enough but feel free to change multiple at a time. Once you've created a sufficiently different face go back to the export tab and export that face. Return to the modify tab and continue modifying the face to get more alternate faces. You should be able to create 6-10 different faces from the original 3 2D images you started with. Here is an example of what changing the Age slider does to a face.
+It is recommended that you use 1 slider at a time and use your judgment to decide if the new face you've created is sufficiently different enough from what you started with. 1 slider at a time should be enough but feel free to change multiple at a time. Once you've created a sufficiently different face go back to the export tab and export that face. Return to the modify tab and continue modifying the face to get more alternate faces. You should be able to create 6-10 different faces from the original 3 2D images you started with. Here is an example of what setting the Age slider to the max-age does to the previous face shown.
 
-Placeholder
+![image](https://user-images.githubusercontent.com/47124039/165213487-543c6dc4-a0c3-42d4-8a66-b10a5fb31ea2.png)
 
 
 # Exporting your 3D Face
@@ -58,6 +58,12 @@ If you followed the steps in the Application setup correctly all you need to do 
 
 Click on this button and the file directory will pop up allowing you to name the file and choose where to export it to. Highly recommend creating a separate folder to store all your face data because exporting 1 face should create 3 different files(JPG, MTL, OBJ) if you've set it up correctly. It is also highly recommended that you put the 3 different file types into 1 folder representing 1 one face so you don't have to go looking for each different file for one face in the future. Here is an example of what I'm referring to.
 
-Placeholder
+![image](https://user-images.githubusercontent.com/47124039/165213695-762ac1d0-7cc4-423c-ac3c-1e90116c96d3.png)
+
+
+and each folder should look like this inside for you
+
+![image](https://user-images.githubusercontent.com/47124039/165213872-4c05f7c1-7cb7-443c-8d0b-90cbdca4845f.png)
+
 
 You should have everything you need to know about FaceGen. Good Luck!
