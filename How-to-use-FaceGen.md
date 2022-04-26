@@ -48,7 +48,8 @@ In order to modify your 3D face after you've exported it, you need to navigate t
 
 As you can see this will allow you to change the Age, Gender, Caricature, symmetry, and ethnicity of your face. All you need to do is move a slider from one direction to the other and you will see the change in real-time. 
 
-It is recommended that you use 1 slider at a time and use your judgment to decide if the new face you've created is sufficiently different enough from what you started with. 1 slider at a time should be enough but feel free to change multiple at a time. Once you've created a sufficiently different face go back to the export tab and export that face. Return to the modify tab and continue modifying the face to get more alternate faces. You should be able to create 6-10 different faces from the original 3 2D images you started with. Here is an example of what setting the Age slider to the max-age does to the previous face shown.
+It is recommended that you use 1 slider at a time and use your judgment to decide if the new face you've created is sufficiently different enough from what you started with. 1 slider at a time should be enough but feel free to change multiple at a time. 
+Once you've created a sufficiently different face go back to the export tab and export that face. Return to the modify tab and continue modifying the face to get more alternate faces. You should be able to create 6-10 different faces from the original 3 2D images you started with. Here is an example of what setting the Age slider to the max-age does to the previous face shown (and this would be considered sufficient enough to export as another face).
 
 ![image](https://user-images.githubusercontent.com/47124039/165213487-543c6dc4-a0c3-42d4-8a66-b10a5fb31ea2.png)
 
