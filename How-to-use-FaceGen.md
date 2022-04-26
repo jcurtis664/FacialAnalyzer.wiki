@@ -1,5 +1,6 @@
 In order to make more faces for your database, we used an application called FaceGen. It was the only free software we could locate that could input 2D images and output them as 3D images with sufficient quality as well as with the data types that were required (JPEG, OBJ, & MTL).
 
+#Installing FaceGen
 https://facegen.com/modeller.htm
 
 This is the link to download the software and again we used the free version which has no hair included and has a big FG in blue printed on the forehead.
