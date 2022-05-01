@@ -81,3 +81,5 @@ FaceGen Modeller is a free 3D modeling software and is necessary for generating 
 FaceGen Modeller Demo can be downloaded [here](https://facegen.com/modeller_demo.htm).
 
 Simply click the 'fgModeller331Demo64.msi' button to download the 64-bit installer. Then, open the installer and follow the instructions.
+
+![FaceGenModellerDownload](https://user-images.githubusercontent.com/90427474/166132006-e15f9444-9b7a-4d25-ae96-6d3127ddfe99.png)
