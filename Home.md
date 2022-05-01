@@ -76,3 +76,8 @@ Then, simply copy the 'openpyxl' folder and the 'openpyxl.dist-info' folder into
 
 ***
 ### Installing FaceGen
+FaceGen Modeller is a free 3D modeling software and is necessary for generating and manipulating 3D faces and head meshes for the database.
+
+FaceGen Modeller Demo can be downloaded [here](https://facegen.com/modeller_demo.htm).
+
+Simply click the 'fgModeller331Demo64.msi' button to download the 64-bit installer. Then, open the installer and follow the instructions.
